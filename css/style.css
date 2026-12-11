@@ -1,0 +1,285 @@
+
+:root {
+    --hefc-body: #ffffff;
+    --hefc-teal: #002A38;
+    --hefc-teal-hover: #004D63;
+    --hefc-lime: #D2DC62;
+    --hefc-lime-hover: #b4bb64;
+    --hefc-text: #000000;
+    --hefc-coral: #EE583F;
+    --hefc-coral-hover: #D94322;
+    --hefc-green: #085E51;
+
+    --bs-body-bg: var(--hefc-body);
+
+    --bs-primary: var(--hefc-teal);
+    --bs-primary-rgb: 0, 42, 56;
+}
+
+body {
+    color: var(--hefc-text);
+}
+
+
+ /* NAVBAR */
+
+.navbar .nav-link {
+    font-family: 'Kanit', sans-serif;
+    font-size: 14pt;
+    font-weight: 400;
+}
+
+.navbar .dropdown-toggle {
+    font-family: 'Kanit', sans-serif;
+    font-size: 12pt;
+    font-weight: 700;
+}
+
+.navbar .btn-donate {
+    font-family: 'Kanit', sans-serif;
+    font-size: 12pt;
+    font-weight: 500;
+}
+
+
+.btn-donate {
+    background-color: var(--hefc-lime);
+    border-color: var(--hefc-lime);
+    color: var(--hefc-teal);
+}
+
+.btn-donate:hover,
+.btn-donate:focus-visible {
+    background-color: var(--hefc-lime-hover);
+    border-color: var(--hefc-lime-hover);
+    color: var(--hefc-teal);
+    transform: translateY(-4px);
+}
+
+.navbar .nav-link.active {
+    color: var(--hefc-lime);
+}
+
+.navbar .dropdown-toggle {
+    color: var(--hefc-body);
+}
+
+
+
+ /* FOOTER */
+
+footer {
+    background-color: var(--hefc-teal);
+    color: var(--hefc-lime);
+}
+
+footer a {
+    color: var(--hefc-lime);
+}
+
+.text-body-secondary {
+    color: var(--hefc-lime);
+}
+
+
+
+
+
+
+
+
+
+
+ /* HERO */
+
+
+.hero {
+    background-image: url(../assets/images/banner-home-1600w.webp);
+}
+
+.hero-donate {
+    background-image: url(../assets/images/banner-donate-1600w.webp);
+}
+
+.hero-request {
+    background-image: url(../assets/images/banner-request-1600w.webp);
+}
+
+
+.hero h1 {
+    color: var(--hefc-teal);
+    font-family: 'Kanit', sans-serif;
+    font-size: 83pt;
+    font-weight: 700;
+    line-height: 91%;
+}
+
+.hero p {
+    color: var(--hefc-teal);
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 31pt;
+    font-weight: 700;
+}
+
+
+.btn-hero-donate,
+.btn-hero-request {
+    color: var(--hefc-body);
+    font-family: 'Kanit', sans-serif;
+    font-size: 17pt;
+    font-weight: 400;
+}
+
+
+
+
+.btn-hero-donate {
+    background-color: var(--hefc-coral);
+    border-color: var(--hefc-coral);
+}
+
+.btn-hero-request {
+    background-color: var(--hefc-teal);
+    border-color: var(--hefc-teal);
+}
+
+
+.btn-hero-donate:hover,
+.btn-hero-donate:focus-visible {
+    background-color: var(--hefc-coral-hover);
+    border-color: var(--hefc-coral-hover);
+    color: var(--hefc-body);
+    transform: translateY(-4px);
+}
+
+.btn-hero-request:hover,
+.btn-hero-request:focus-visible {
+    background-color: var(--hefc-teal-hover);
+    border-color: var(--hefc-teal-hover);
+    color: var(--hefc-body);
+    transform: translateY(-4px);
+}
+
+
+
+
+
+
+
+ /* WHAT WE DO? */
+
+.what-we-do h2 {
+    font-family: 'Kanit', sans-serif;
+    font-size: 55pt;
+    font-weight: 700;
+    color: var(--hefc-green);
+}
+
+.what-we-do p {
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 17pt;
+    font-weight: 400;
+}
+
+
+
+
+
+
+
+
+ /* WAYS TO GET INVOLVED */
+
+.ways-to-get-involved {
+    background-color: var(--hefc-teal);
+}
+
+.ways-to-get-involved h2 {
+    font-family: 'Kanit', sans-serif;
+    font-size: 55pt;
+    font-weight: 700;
+    color: var(--hefc-body);
+}
+
+.ways-to-get-involved .card {
+    background-color: var(--hefc-lime);
+    border: none;
+}
+
+.ways-to-get-involved .card h3 {
+    font-family: 'Kanit', sans-serif;
+    font-size: 41pt;
+    font-weight: 700;
+    color: var(--hefc-teal);
+}
+
+.ways-to-get-involved .card p {
+    font-family: 'Kanit', sans-serif;
+    font-size: 17pt;
+    font-weight: 400;
+    color: var(--hefc-teal);
+}
+
+.ways-to-get-involved .card .btn {
+    background-color: var(--hefc-teal);
+    border-color: var(--hefc-teal);
+    color: var(--hefc-body);
+}
+
+
+.ways-to-get-involved .card .btn:hover,
+.ways-to-get-involved .card .btn:focus-visible {
+    background-color: var(--hefc-teal-hover);
+    border-color: var(--hefc-teal-hover);
+    color: var(--hefc-body);
+    transform: translateY(-4px);
+}
+
+
+
+
+/* WHAT'S NEW */
+
+.whats-new {
+    background-color: var(--hefc-body);
+}
+
+.whats-new h2 {
+    font-family: 'Kanit', sans-serif;
+    font-size: 55pt;
+    font-weight: 700;
+    color: var(--hefc-green);
+}
+
+.whats-new .card {
+    background-color: var(--hefc-lime);
+    border: none;
+}
+
+.whats-new .card h3 {
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 20pt;
+    font-weight: 700;
+    color: var(--hefc-green);
+}
+
+.whats-new .card p {
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 17pt;
+    font-weight: 400;
+    color: var(--hefc-text);
+}
+
+.whats-new .card .btn {
+    background-color: var(--hefc-teal);
+    border-color: var(--hefc-teal);
+    color: var(--hefc-body);
+}
+
+.whats-new .card .btn:hover,
+.whats-new .card .btn:focus-visible {
+    background-color: var(--hefc-teal-hover);
+    border-color: var(--hefc-teal-hover);
+    color: var(--hefc-body);
+    transform: translateY(-4px);
+}
