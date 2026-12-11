@@ -14,6 +14,7 @@
 
     --bs-primary: var(--hefc-teal);
     --bs-primary-rgb: 0, 42, 56;
+    --bs-secondary-color: var(--hefc-lime);
 }
 
 body {
@@ -83,7 +84,7 @@ footer a {
 }
 
 .text-body-secondary {
-    color: var(--hefc-lime);
+    color: var(--hefc-lime)!important;
 }
 
 
