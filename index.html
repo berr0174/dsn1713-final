@@ -187,7 +187,7 @@
             </div>
 
             <div class="col-md-6 col-lg-3">
-                <article class="card news-card h-100">
+                <article class="card news-card h-100 p-3">
                     <img class="card-img-top" src="assets/images/news-photo-2.webp" alt="St. Thomas the Apostle community supporting HEFC">
 
                     <div class="card-body">
@@ -199,7 +199,7 @@
             </div>
 
             <div class="col-md-6 col-lg-3">
-                <article class="card news-card h-100">
+                <article class="card news-card h-100 p-3">
                     <img class="card-img-top" src="assets/images/news-photo-3.webp" alt="Participants at the 2026 annual walkathon">
 
                     <div class="card-body">
@@ -211,7 +211,7 @@
             </div>
 
             <div class="col-md-6 col-lg-3">
-                <article class="card news-card h-100">
+                <article class="card news-card h-100 p-3">
                     <img class="card-img-top" src="assets/images/news-photo-4.webp" alt="HEFC Hero June 2025">
 
                     <div class="card-body">
@@ -234,7 +234,6 @@
     <div class="swiper-slide">Slide 1</div>
     <div class="swiper-slide">Slide 2</div>
     <div class="swiper-slide">Slide 3</div>
-    ...
   </div>
   <!-- If we need pagination -->
   <div class="swiper-pagination"></div>
@@ -245,33 +244,7 @@
 
   <!-- If we need scrollbar -->
   <div class="swiper-scrollbar"></div>
-</div>
-
-
-  <script> const swiper = new Swiper('.swiper', {
-  // Optional parameters
-  direction: 'vertical',
-  loop: true,
-
-  // If we need pagination
-  pagination: {
-    el: '.swiper-pagination',
-  },
-
-  // Navigation arrows
-  navigation: {
-    nextEl: '.swiper-button-next',
-    prevEl: '.swiper-button-prev',
-  },
-
-  // And if we need scrollbar
-  scrollbar: {
-    el: '.swiper-scrollbar',
-  },
-});
-
-</script>
-
+</div>    
 
 
 
@@ -352,7 +325,16 @@
    <!-- SWIPER JS  -->
   <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
 
-
+<script>
+const swiper = new Swiper('.swiper', {
+  slidesPerView: 3,
+  spaceBetween: 10,
+  navigation: {
+    nextEl: ".swiper-button-next",
+    prevEl: ".swiper-button-prev"
+  }
+});
+</script>
 
 </body>
 </html>
