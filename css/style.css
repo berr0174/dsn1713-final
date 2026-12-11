@@ -23,6 +23,10 @@ body {
 
  /* NAVBAR */
 
+ .navbar-brand {
+    margin-right: auto;
+ }
+
 .navbar .nav-link {
     font-family: 'Kanit', sans-serif;
     font-size: 14pt;
@@ -39,6 +43,7 @@ body {
     font-family: 'Kanit', sans-serif;
     font-size: 12pt;
     font-weight: 500;
+    margin-right: 24px;
 }
 
 
