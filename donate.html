@@ -24,25 +24,39 @@
     <header class="sticky-top">
 
         <nav class="navbar navbar-expand-lg navbar-dark bg-primary py-3">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="index.html"><img class="img-fluid" src="assets/icons/hefc-logo.svg" alt="HEFC logo that looks like a green apple" width="50"></a>
+        <div class="container-fluid px-4 px-lg-5">
+          <a class="navbar-brand d-lg-none d-lg-block" href="index.html"><img class="img-fluid" src="assets/icons/hefc-logo.svg" alt="HEFC logo that looks like a green apple" width="50"></a>
+          
+
+            <a class="btn btn-donate btn-sm d-lg-none d-lg-block" href="donate.html">MAKE A DONATION</a>
+
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav ms-auto">
-                <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="index.html">HOME</a>
+            <ul class="navbar-nav gap-lg-3">
+              <li>
+                <a class="navbar-brand d-none d-lg-block" href="index.html"><img class="img-fluid" src="assets/icons/hefc-logo.svg" alt="HEFC logo that looks like a green apple" width="50"></a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">HOME</a>
                 </li>
                 <li class="nav-item">
-                <a class="nav-link" href="donate.html">DONATE</a>
+                <a class="nav-link active" aria-current="page" href="donate.html">DONATE</a>
                 </li>
                 <li class="nav-item">
                 <a class="nav-link" href="request.html">REQUEST FOOD</a>
                 </li>
                 <li class="nav-item">
                 <a class="nav-link" href="#">ABOUT US</a>
+                
                 </li>                
+              
+
+            </ul>
+
+
+            <ul class="navbar-nav ms-auto">
                 <li class="nav-item dropdown">
                 <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                     English
@@ -52,9 +66,10 @@
                 </ul>
                 </li>
                 <li class="nav-item ms-md-3 my-2 my-md-0">
-                <a class="btn btn-donate btn-sm" href="donate.html">MAKE A DONATION</a>
+                  <a class="btn btn-donate d-none d-lg-block" href="https://www.canadahelps.org/en/dn/8179" target="_blank">MAKE A DONATION</a>
                 </li>                
             </ul>
+
             </div>
         </div>
         </nav>
@@ -67,133 +82,182 @@
 
   <main>
 
-    <!-- HERO -->
-    <section class="hero-donate">
-      <div class="container py-5">
-        <div class="row align-items-center gy-5 py-lg-5">
+<!-- HERO -->
+<section class="hero">
+  <img class="hero-image" srcset="/assets/images/banner-donate-1600w.webp,
+      /assets/images/banner-donate-2400w.webp 2400w,
+      /assets/images/banner-donate-1200w.webp 1200w,
+      /assets/images/banner-donate-800w.webp 800w,
+      /assets/images/banner-donate-1600w.webp 1600w"
+      sizes="100vw"
+      alt="People passing a box of donated food">
 
-          <div class="col-lg-7">
-            <h1 id="hero-title" class="display-2 mb-4">Donate</h1>
-            <p class="lead max-text mb-4">
-              Every donation makes a difference
-            </p>
+  <div class="container py-5">
+    <div class="row align-items-center gy-5 py-lg-5">
 
-            <div class="d-flex flex-wrap gap-3">
-              <a href="/order.html" class="btn btn-primary btn-order btn-lg">MAKE A DONATION</a>
-            </div>
-
+      <div class="col-lg-7 z-3">
+        <h1 id="hero-title" class="display-2 mb-4">Donate</h1>
+        <p class="lead max-text mb-4">
+          Every donation makes a difference
+        </p>
+        <div class="d-flex flex-wrap gap-3">
+          <a href="https://www.canadahelps.org/en/dn/8179" target="_blank" class="btn btn-hero-donate btn-lg">MAKE A DONATION</a>
         </div>
       </div>
-    </section>
-    </section>
-
-    <section class="border-top border-2>
-
-    </section>
+    </div>
+  </div>
+</section>
 
 
-    <section class="border-top border-2">
-      <div class="container py-5">
-        <h2>A 100% of donations goes towards supporting your community</h2>
+
+ <!-- 100 DONATIONS -->
+
+<section class="what-we-do">
+  <div class="container py-5">
+
+    <h2 class="mb-4">100% of Donations Go Towards Supporting Your Community</h2>
+
+    <div class="row align-items-center gy-4">
+
+      <div class="col-lg-7">
         <p>Every dollar donated is used to purchase food over and above what we receive from the Ottawa Food Bank, often including fresh vegetables and fruit, or special dietary food needs. Donations also help us to cover urgent, unforeseen costs which may arise due to equipment breakdown, power outages, refrigeration, insufficient storage capacity, etc.</p>
-        <p>The City of Ottawa provides us with a rent-free space and a monetary grant which meets the majority of our administrative costs. The many volunteers that help the Centre to operate means that we do not have to use monetary donations to ensure its function.</p>
-        
-        <img class="img-fluid w-100" src="assets/images/food-donation-family.webp" alt="HEFC volunteers preparing food">
 
-
+        <p>The City of Ottawa provides us with a rent-free space and a monetary grant which meets the majority of its administrative costs. The many volunteers that help the Centre to operate means that we do not have to use monetary donations to ensure its function.</p>
       </div>
 
-    </section>
-
-
-    <section>
-      <div class="container">
-        <h2>Did you know?</h2>
-        <p>Teams of volunteers help us each day we are open! Not only assisting with client registration but also purchasing bulk food items, unpacking, sorting and stocking food in the Centre. Volunteers also put together client food packages. This often means repackaging dry bulk food into individual portions.</p>
-
-        <p>Our volunteer Board of Directors helps guide the Centre's operation, manages its financial situation, liaises with the City, creates content for the website and social media accounts, and ensures that the Centre operates in manner aligned with its obligations to the Ottawa Food Bank.</p>
-
+      <div class="col-lg-5">
+        <img class="img-fluid w-100" src="assets/images/food-donation-family.webp" alt="A mother and her son receiving a box of donated food">
       </div>
-    </section>
+
+    </div>
+  </div>
+</section>
 
 
 
-    <section class="">
-      <div class="container">
-        <div class="text-center">
-          <h2>Ways to Get Involved</h2>
-            <div class="row g-4">
-              <div class="col-lg-4">
-                <article class="card">
-                  <h3>Donate</h3>
-                  <p>Your support helps us provide essential food assistance</p>
-                  <button class="btn btn-primary btn-order btn-lg">READ MORE</button>
-                </article>
 
-                <article class="card">
-                  <h3>Host a Food Drive</h3>
-                  <p>Organize a food drive at your school or place of work</p>
-                  <button class="btn btn-primary btn-order btn-lg">READ MORE</button>
-                </article>                
+<!-- DID YOU KNOW -->
+<section class="did-you-know">
+  <div class="container py-5">
 
-                <article class="card">
-                  <h3>Volunteer</h3>
-                  <p>Help stock our Shelves and support local families facing food insecurity. </p>
-                  <button class="btn btn-primary btn-order btn-lg">READ MORE</button>
-                </article>                   
+    <h2 class="mb-4">Did you know?</h2>
+      <div class="row g-3">
+
+      <div class="col-lg-6">
+        <div class="info-card h-100">
+          <p>Teams of volunteers help us each day we are open! Not only assisting with client registration but also purchasing bulk food items, unpacking, sorting and stocking food in the Centre. Volunteers also put together client food packages. This often means repackaging dry bulk food into individual portions.</p>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="info-card h-100">
+          <p>Our volunteer Board of Directors helps guide the Centre's operation, manages its financial situation, liaises with the City, creates content for the website and social media accounts, and ensures that the Centre operates in a manner aligned with its obligations to the Ottawa Food Bank.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- WAYS TO GET INVOLVED -->
+<section class="ways-to-get-involved">
+    <div class="container py-5">
+      <h2 class="text-center py-4">Ways to Get Involved</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <article class="card h-100">
+            <div class="card-body">
+              <h3>Donate</h3>  
+               <p>Your support helps us provide essential food assistance.</p>
+               <a href="donate.html" class="btn btn-primary btn-lg">READ MORE</a>
               </div>
-            </div>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="card h-100">
+              <div class="card-body">
+                <h3>Host a Food Drive</h3>
+                <p>Organize a food drive at your school or place of work.</p>
+                <a href="#" class="btn btn-primary btn-lg">READ MORE</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="card h-100">
+              <div class="card-body">
+                <h3>Volunteer</h3>
+                <p>Help stock our shelves and support local families facing food insecurity.</p>
+                <a href="#" class="btn btn-primary btn-lg">READ MORE</a>
+              </div>
+            </article>
+          </div>
         </div>
       </div>
     </section>
 
 
  
-   <section>
-      <div class="container">
-        <h2>Other Ways to Help</h2>
-        <h4>Volunteer</h4>
+<!-- OTHER WAYS TO HELP -->
+<section class="other-ways-to-help">
+  <div class="container py-5">
+
+    <h2 class="mb-4">Other Ways to Help</h2>
+      <div class="row g-4">
+
+      <div class="col-lg-6">
+        <h3>Volunteer</h3>
+
         <p>To volunteer at the Centre, send an email to our Executive Coordinator at info@hefc.ca, outlining the reasons why you want to volunteer and your availability. We will ask that you complete a Volunteer Application form.</p>
 
-        <p>To work at the Centre, you must be able to lift at least 10lbs. Our facility is very limited in space, and parts of our operation is in tight quarters.</p>
+        <p>To work at the Centre, you must be able to lift at least 10lbs. Our facility is very limited in space, and parts of our operation are in tight quarters.</p>
 
-        <a class="btn btn-primary btn-sm" href="#">SEND US AN EMAIL</a>
+        <a class="btn btn-hero-donate btn-lg" href="#">SEND US AN EMAIL</a>
+      </div>
 
-        <h4>Grow a Garden</h4>        
-        <p>It doesn't take much to make a difference. Like to garden? How about sharing the fruits (or should we say vegetables?) of your labour by growing an extra row and bringing it in sometime?</p>    
-        
-        <h4>Become a Board Member</h4>        
-        <p>The HEFC is managed by a board of directors that meets monthly (10 times per year). We are always looking for enthusiastic people to serve on the board. If your skill set includes nutrition, planning, spreadsheet analysis, or technical abilities, we likely will have a role for you!</p>        
-        
-        <h4>Organise a Fundraiser of Food Drive</h4>        
-        <p>Don't have time to volunteer at our Centre? How about organizing a fundraiser or food drive at your school or place of work? </p>
+      <div class="col-lg-6">
 
+        <h3>Grow a Garden</h3>
+        <p>It doesn't take much to make a difference. Like to garden? How about sharing the fruits (or should we say vegetables?) of your labour by growing an extra row and bringing it in sometime?</p>
+
+        <h3>Become a Board Member</h3>
+        <p>The HEFC is managed by a board of directors that meets monthly (10 times per year). We are always looking for enthusiastic people to serve on the board. If your skill set includes nutrition, planning, spreadsheet analysis, or technical abilities, we likely will have a role for you!</p>
+
+        <h3>Organize a Fundraiser or Food Drive</h3>
+        <p>Don't have time to volunteer at our Centre? How about organizing a fundraiser or food drive at your school or place of work?</p>
 
       </div>
-    </section>
+
+    </div>
+  </div>
+</section>
 
 
 
   </main>
 
   <!-- FOOTER -->
+
  <footer class="site-footer py-5" data-bs-theme="dark">
     <div class="container">
       <div class="row gy-4">
-
-        <div class="col-sm-6 col-lg-3">
-          <h2 class="h4">LOCATION</h2>
-          <address class="mb-0 text-body-secondary">
+            <div class="col-12 col-lg-3 text-center text-lg-start ps-lg-5">
+              <a class="footer-brand" href="index.html">
+                <img class="img-fluid" src="assets/icons/hefc-logo.svg" alt="HEFC logo that looks like a green apple" width="100"></a>
+            </div>
+        <div class="col-lg-3">
+          <h2 class="h4 text-center text-lg-start">LOCATION</h2>
+          <address class="mb-0 text-body-secondary text-center text-lg-start">
             Heron Road Community Centre Building<br>
             1480 Heron Road, 1st Floor,<br>
             Ottawa, ON K1V 6A5<br>
-            <a href="https://maps.app.goo.gl/f47dDYUbtsbAhFsAA" class="link-light">Get directions</a><br>
+            <a href="https://maps.app.goo.gl/f47dDYUbtsbAhFsAA" target="_blank">Get directions</a><br>
           </address>
         </div>
 
-        <div class="col-sm-6 col-lg-3">
-          <h2 class="h4">HOURS</h2>
-          <ul class="list-unstyled text-body-secondary mb-0">
+        <div class="col-lg-3">
+          <h2 class="h4 text-center text-lg-start">HOURS</h2>
+          <ul class="list-unstyled text-body-secondary mb-0 text-center text-lg-start">
             <li>Tuesday  1:30 PM-3:30 PM</li>
             <li>Wednesday  6:00 PM-8:00 PM</li>
             <li>Thursday  1:30 PM-3:30 PM</li>
@@ -201,37 +265,39 @@
           </ul>
         </div>
 
-        <div class="col-sm-6 col-lg-3">
+        <div class="col-lg-3">
           <nav aria-label="Footer">
-            <h2 class="h4">CONTACT US</h2>
-            <ul class="list-unstyled mb-0">
-              <li>Phone: <a href="tel:+1637379090" class="link-light">63-737-9090</a></li>
-              <li>Email: <a href="/privacy.html" class="link-light">info@hefc.ca</a></li>
-            </ul>
-          </nav>
-        </div>
-
-        <div class="col-sm-6 col-lg-3">
-          <h2 class="h4">Follow us</h2>
-          <ul class="list-inline fs-3 mb-0">
-            <li class="list-inline-item me-3">
-              <a href="https://instagram.com/" class="link-light" aria-label="HEFC on Instagram">
+            <h2 class="h4 text-center text-lg-start">CONTACT US</h2>
+            <ul class="list-unstyled mb-0 text-center text-lg-start">
+              <li>Phone: <a href="tel:+1637379090" >63-737-9090</a></li>
+              <li>Email: <a href="#">info@hefc.ca</a></li>
+            <li class="list-inline-item py-3">
+              <a href="https://www.instagram.com/heronemergencyfood/" target="_blank" aria-label="HEFC on Instagram" ><img class="img-fluid" src="assets/icons/instagram-icon.svg" alt="HEFC Instagram logo" width="50">
                 <i class="bi bi-instagram" aria-hidden="true"></i>
               </a>
             </li>
             <li class="list-inline-item">
-              <a href="https://facebook.com/" class="link-light" aria-label="HEFC on Facebook">
+              <a href="https://www.facebook.com/fb-answers/heron-road-food-bank/" target="_blank" aria-label="HEFC on Facebook"><img class="img-fluid" src="assets/icons/facebook-icon.svg" alt="HEFC Facebook logo" width="50">
                 <i class="bi bi-facebook" aria-hidden="true"></i>
               </a>
             </li>
+
+            </ul>
+          </nav>
+        </div>
+
+        <div class="col-lg-3">
+          <ul class="list-inline fs-3 mb-0">
+
           </ul>
         </div>
       </div>
+      
 
-      <hr class="my-4 opacity-25">
-      <p class="mb-0 text-body-secondary small">© 2026 HEFC</p>
+
     </div>
   </footer>
+
 
   <!-- Bootstrap JS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>

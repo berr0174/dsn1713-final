@@ -5,10 +5,13 @@
     --hefc-teal-hover: #004D63;
     --hefc-lime: #D2DC62;
     --hefc-lime-hover: #b4bb64;
-    --hefc-text: #000000;
+    --hefc-text: #002A38;
     --hefc-coral: #EE583F;
     --hefc-coral-hover: #D94322;
     --hefc-green: #085E51;
+    --hefc-grey: #EEEEEE;
+    --hefc-card-blue: #B2D9DE;
+    --hefc-card-light-blue: #ECF5F7;
 
     --bs-body-bg: var(--hefc-body);
 
@@ -19,7 +22,9 @@
 
 body {
     color: var(--hefc-text);
+    
 }
+
 
 
  /* NAVBAR */
@@ -30,19 +35,19 @@ body {
 
 .navbar .nav-link {
     font-family: 'Kanit', sans-serif;
-    font-size: 14pt;
+    font-size: 18px;
     font-weight: 400;
 }
 
 .navbar .dropdown-toggle {
     font-family: 'Kanit', sans-serif;
-    font-size: 12pt;
+    font-size: 14px;
     font-weight: 700;
 }
 
 .navbar .btn-donate {
     font-family: 'Kanit', sans-serif;
-    font-size: 12pt;
+    font-size: 14px;
     font-weight: 500;
     margin-right: 24px;
 }
@@ -88,9 +93,9 @@ footer a {
 }
 
 
-
-
-
+.footer-brand img {
+    display: inline-block;
+}
 
 
 
@@ -100,21 +105,18 @@ footer a {
 
 
 .hero {
-    background-image: url(../assets/images/banner-home-1600w.webp);
+    position: relative;
     background-repeat: no-repeat;
     background-size: cover;
 }
 
-.hero-donate {
-    background-image: url(../assets/images/banner-donate-1600w.webp);
-    background-repeat: no-repeat;
-    background-size: cover;
-}
-
-.hero-request {
-    background-image: url(../assets/images/banner-request-1600w.webp);
-    background-repeat: no-repeat;
-    background-size: cover;    
+.hero-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
 }
 
 
@@ -175,10 +177,16 @@ footer a {
 
 
 
+/* HOME PAGE */
 
 
+ /* WHAT WE DO? (HOME PAGE) & 100 DONATIONS (DONATE PAGE) */
 
- /* WHAT WE DO? */
+.what-we-do {
+    background-color: var(--hefc-grey);
+}
+
+
 
 .what-we-do h2 {
     font-family: 'Kanit', sans-serif;
@@ -192,10 +200,6 @@ footer a {
     font-size: 17px;
     font-weight: 400;
 }
-
-
-
-
 
 
 
@@ -218,6 +222,11 @@ footer a {
     border: none;
 }
 
+.ways-to-get-involved .card-body {
+    display: flex;
+    flex-direction: column;
+}
+
 .ways-to-get-involved .card h3 {
     font-family: 'Kanit', sans-serif;
     font-size: 30px;
@@ -236,6 +245,8 @@ footer a {
     background-color: var(--hefc-teal);
     border-color: var(--hefc-teal);
     color: var(--hefc-body);
+    align-self: flex-start;
+    margin-top: auto;
 }
 
 
@@ -246,6 +257,10 @@ footer a {
     color: var(--hefc-body);
     transform: translateY(-4px);
 }
+
+
+
+
 
 
 
@@ -300,7 +315,247 @@ footer a {
 
 
 
-.swiper {
-  width: 100%;
-  height: 300px;
+
+
+
+
+/* DONATE PAGE */
+
+/* DID YOU KNOW */
+
+.did-you-know {
+    background-color: var(--hefc-body);
 }
+
+.did-you-know h2,
+.other-ways-to-help h2 {
+    font-family: 'Kanit', sans-serif;
+    font-size: 55px;
+    font-weight: 700;
+    color: var(--hefc-green);
+}
+
+.did-you-know .info-card {
+    background-color: var(--hefc-card-blue);
+    border-radius: 8px;
+    padding: 24px;
+}
+
+.did-you-know p,
+.other-ways-to-help p {
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    color: var(--hefc-text);
+    margin-bottom: 0;
+}
+
+
+/* OTHER WAYS TO HELP */
+
+.other-ways-to-help {
+    background-color: var(--hefc-grey);
+}
+
+.other-ways-to-help h3 {
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--hefc-text);
+}
+
+.other-ways-to-help p {
+    margin-bottom: 12px;
+}
+
+
+
+
+/* REQUEST FOOD PAGE */
+
+/* CATCHMENT AREA */
+
+.catchment-area {
+    background-color: var(--hefc-teal);
+    color: white;
+    padding-bottom: 30px;
+}
+
+.catchment-area h2 {
+    font-family: 'Kanit', sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    color: var(--hefc-coral);
+}
+
+.catchment-area p {
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 17px;
+    
+}
+
+
+/* WHAT TO KNOW BEFORE YOUR VISIT */
+
+.what-to-know {
+    background-color: var(--hefc-body);
+    color: var(--hefc-text);
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 17px;
+}
+
+.what-to-know h2 {
+    font-family: 'Kanit', sans-serif;
+    font-size: 55px;
+    font-weight: 700;
+    color: var(--hefc-green);
+}
+
+.what-to-know h5 {
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+
+
+
+
+/* FREQUENTLY ASKED QUESTIONS */
+
+.frequently-asked-questions {
+    background-color: var(--hefc-card-blue);
+}
+
+.frequently-asked-questions h2 {
+    font-family: 'Kanit', sans-serif;
+    font-size: 55px;
+    font-weight: 700;
+    color: var(--hefc-teal);
+}
+
+.frequently-asked-questions .card {
+    background-color: var(--hefc-card-light-blue);
+    border: none;
+}
+
+.frequently-asked-questions .card h3 {
+    font-family: 'Kanit', sans-serif;
+    font-size: 27px;
+    font-weight: 700;
+    color: var(--hefc-text);
+}
+
+.frequently-asked-questions p {
+    font-family: 'Kanit', sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    color: var(--hefc-text);
+}
+
+
+
+
+
+/* LIVE OUTSIDE OF OUR CATCHMENT? */
+
+.outside-catchment {
+    background-color: var(--hefc-grey);
+    color: var(--hefc-text);
+    font-family: 'Ubuntu', sans-serif;
+}
+
+.outside-catchment h2 {
+    font-family: 'Kanit', sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--hefc-green);
+}
+
+
+.outside-catchment h6 .outside-catchment h4 {
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.outside-catchment a {
+    color: var(--hefc-coral);
+}
+
+
+
+
+
+/* SWIPER (HOME PAGE) */
+
+.whats-new .swiper {
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+    padding: 20px 40px 55px;
+}
+
+.whats-new .swiper-slide {
+    height: auto;
+    display: flex;
+}
+
+.whats-new .news-card {
+    width: 100%;
+    height: 100%;
+}
+
+.whats-new .news-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.whats-new .news-card .card-body {
+    display: flex;
+    flex-direction: column;
+}
+
+.whats-new .news-card .btn {
+    align-self: flex-start;
+    margin-top: auto;
+}
+
+
+
+
+/* SWIPER (REQUEST PAGE) */
+
+.frequently-asked-questions .swiper {
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+    padding: 20px 40px 55px;
+}
+
+.frequently-asked-questions .swiper-slide {
+    height: auto;
+    display: flex;
+}
+
+.frequently-asked-questions .card {
+    width: 100%;
+    height: 100%;
+}
+
+.frequently-asked-questions .card img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.frequently-asked-questions .card h3 {
+    font-size: 18px;
+}
+
+.frequently-asked-questions .card p {
+    font-family: 'Ubuntu', sans-serif;
+    font-size: 15px;
+}
+

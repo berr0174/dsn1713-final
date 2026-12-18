@@ -13,6 +13,14 @@
   <!-- Bootstrap 5.3 (CDN) -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 
+   <!-- SWIPER (CDN) -->
+
+  <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+/>
+
+
   <!-- CSS -->
   <link rel="stylesheet" href="css/style.css">
 
@@ -24,25 +32,39 @@
     <header class="sticky-top">
 
         <nav class="navbar navbar-expand-lg navbar-dark bg-primary py-3">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="index.html"><img class="img-fluid" src="assets/icons/hefc-logo.svg" alt="HEFC logo that looks like a green apple" width="50"></a>
+        <div class="container-fluid px-4 px-lg-5">
+          <a class="navbar-brand d-lg-none d-lg-block" href="index.html"><img class="img-fluid" src="assets/icons/hefc-logo.svg" alt="HEFC logo that looks like a green apple" width="50"></a>
+          
+
+            <a class="btn btn-donate btn-sm d-lg-none d-lg-block" href="donate.html">MAKE A DONATION</a>
+
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav ms-auto">
-                <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="index.html">HOME</a>
+            <ul class="navbar-nav gap-lg-3">
+              <li>
+                <a class="navbar-brand d-none d-lg-block" href="index.html"><img class="img-fluid" src="assets/icons/hefc-logo.svg" alt="HEFC logo that looks like a green apple" width="50"></a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">HOME</a>
                 </li>
                 <li class="nav-item">
                 <a class="nav-link" href="donate.html">DONATE</a>
                 </li>
                 <li class="nav-item">
-                <a class="nav-link" href="request.html">REQUEST FOOD</a>
+                <a class="nav-link  active" aria-current="page" href="request.html">REQUEST FOOD</a>
                 </li>
                 <li class="nav-item">
                 <a class="nav-link" href="#">ABOUT US</a>
+                
                 </li>                
+              
+
+            </ul>
+
+
+            <ul class="navbar-nav ms-auto">
                 <li class="nav-item dropdown">
                 <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                     English
@@ -52,9 +74,10 @@
                 </ul>
                 </li>
                 <li class="nav-item ms-md-3 my-2 my-md-0">
-                <a class="btn btn-donate btn-sm" href="donate.html">MAKE A DONATION</a>
+                  <a class="btn btn-donate d-none d-lg-block" href="https://www.canadahelps.org/en/dn/8179" target="_blank">MAKE A DONATION</a>
                 </li>                
             </ul>
+
             </div>
         </div>
         </nav>
@@ -67,50 +90,63 @@
 
   <main>
 
-    <!-- HERO -->
-    <section class="hero-request">
-      <div class="container py-5">
-        <div class="row align-items-center gy-5 py-lg-5">
+<!-- HERO -->
+<section class="hero">
+  <img class="hero-image" srcset="/assets/images/banner-request-1600w.webp,
+      /assets/images/banner-request-2400w.webp 2400w,
+      /assets/images/banner-request-1200w.webp 1200w,
+      /assets/images/banner-request-800w.webp 800w,
+      /assets/images/banner-request-1600w.webp 1600w"
+      sizes="100vw"
+      alt="Hands passing food to another person">
 
-          <div class="col-lg-7">
-            <h1 id="hero-title" class="display-2 mb-4">Request Food</h1>
-            <p class="lead max-text mb-4">
-              Serving Ottawa's Southeast Community
-            </p>
-
-            <div class="d-flex flex-wrap gap-3">
-              <a href="/order.html" class="btn btn-primary btn-order btn-lg">LEARN MORE</a>
-            </div>
-
+  <div class="container py-5">
+    <div class="row align-items-center gy-5 py-lg-5">
+      <div class="col-lg-7 z-3">
+        <h1 id="hero-title" class="display-2 mb-4">Request Food</h1>
+        <p class="lead max-text mb-4">
+          Serving Ottawa's Southeast Community
+        </p>
+        <div class="d-flex flex-wrap gap-3">
+          <a href="#" class="btn btn-hero-donate btn-lg">LEARN MORE</a>
         </div>
       </div>
-    </section>
-    </section>
-
-    <section class="border-top border-2>
-
-    </section>
+    </div>
+  </div>
+</section>
 
 
-    <section class="border-top border-2">
-      <div class="container py-5">
+
+    <!-- CATCHMENT AREA -->
+
+<section class="catchment-area">
+  <div class="container py-5">
+    <div class="row">
+      <div class="col-lg-6">
         <h2>Catchment Area</h2>
         <p>Do you live in the area we serve?</p>
         <p>Due to unprecedented demand on food banks, HEFC is only able to provide food to those who live in the catchment area. HEFC provides emergency food services to households in Alta Vista, Heron Park, Playfair Park, Riverside Park, and Hunt Club East areas only.</p>
-        
-        <img class="img-fluid w-100 h-100" src="assets/images/catchment-area-map.webp" alt="HEFC volunteers preparing food">
-
-
       </div>
+    </div>
+  </div>
+  <div class="container-fluid p-0">
+    <img class="img-fluid w-100" src="assets/images/catchment-area-map.webp" alt="Map showing the HEFC catchment area">
+  </div>
 
-    </section>
+</section>
 
 
-    <section>
-      <div class="container">
-        <h2>What to know before your visit!</h2>
+
+<!-- WHAT TO KNOW BEFORE YOU VISIT -->
+
+<section class="what-to-know">
+  <div class="container py-5">
+    <div class="row align-items-center gy-4">
+
+      <div class="col-lg-7">
+        <h2>What to know<br>before your visit!</h2>
         <h5>Clients may only access Heron Emergency Food Centre once per month.</h5>
-        
+
         <ul>
           <li>Clients must register by providing identifying information before receiving food.</li>
           <li>Please bring proof of name and address for each person in the household. Examples of proof we will accept include: lease, driver's licence, health cards, birth certificates, Ontario Works statement, electricity or heating bill.</li>
@@ -119,81 +155,129 @@
           <li>Clients will be served in order of arrival.</li>
           <li>Doors open one half hour before the food bank official hours. Clients may line up behind the roped area.</li>
         </ul>
-
-        <img class="img-fluid w-50" src="assets/icons/apple-hand-icon.svg" alt="">
-
       </div>
-    </section>
 
-
-
-    <section class="">
-      <div class="container">
-        <div class="text-center">
-          <h2>Frequently Asked Questions</h2>
-            <div class="row g-4">
-              <div class="col-lg-4">
-                <article class="card">
-                  <img class="img-fluid w-25" src="assets/icons/faq-icon-1.svg" alt="">
-                  <h3>Do I need an appointment?</h3>
-                  <p>No, you do not need an appointment to receive food from HEFC.</p>
-                </article>
-
-                <article class="card">
-                  <img class="img-fluid w-25" src="assets/icons/faq-icon-2-5.svg" alt="">
-                  <h3>Can allergies/dietary restrictions be accommodated?</h3>
-                  <p>Heron Emergency Food Centre will attempt to accommodate individual preferences where possible.</p>
-                </article>    
-                
-                <article class="card">
-                  <img class="img-fluid w-25" src="assets/icons/faq-icon-3.svg" alt="">
-                  <h3>What if I don't have a fixed address?</h3>
-                  <p>If you don't have a fixed address, you may still be eligible to receive food assistance. Please contact 613-737-9090 to discuss your situation.</p>
-                </article>
-                
-                <article class="card">
-                  <img class="img-fluid w-25" src="assets/icons/faq-icon-4.svg" alt="">
-                  <h3>How much will I receive? </h3>
-                  <p>Food amounts and type are provided based on the numbers of adults and children in the household.</p>
-                </article>
-                
-                <article class="card">
-                  <img class="img-fluid w-25" src="assets/icons/faq-icon-2-5.svg" alt="">
-                  <h3>Can allergies/dietary restrictions be accommodated?</h3>
-                  <p>Heron Emergency Food Centre will attempt to accommodate individual preferences where possible.</p>
-                </article>                
-
-                  
-              </div>
-            </div>
-        </div>
+      <div class="col-lg-5 text-center">
+        <img class="img-fluid w-75" src="assets/icons/apple-hand-icon.svg" alt="Hand holding an apple">
       </div>
-    </section>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- FREQUENTLY ASKED QUESTIONS -->
+
+<section class="frequently-asked-questions">
+    <div class="container py-5">
+        <h2 class="text-center">Frequently Asked Questions</h2>
+    </div>
+
+
+<!-- Slider main container -->
+<div class="swiper">
+  <!-- Additional required wrapper -->
+  <div class="swiper-wrapper">
+    <!-- Slides -->
+    <div class="swiper-slide">
+      <article class="card h-100">
+          <div class="card-body text-center">
+            <img class="img-fluid w-25 mb-3" src="assets/icons/faq-icon-1.svg" alt="Phone icon">
+            <h3>Do I need an appointment?</h3>
+            <p>No, you do not need an appointment to receive food from HEFC.</p>
+          </div>
+        </article>
+    </div>
+    <div class="swiper-slide">
+      <article class="card h-100">
+          <div class="card-body text-center">
+            <img class="img-fluid w-25 mb-3" src="assets/icons/faq-icon-2-5.svg" alt="Allergy icon represented by a kernel behind a stop sign">
+            <h3>Can allergies/dietary restrictions be accommodated?</h3>
+            <p>Heron Emergency Food Centre will attempt to accommodate individual preferences where possible.</p>
+          </div>
+        </article>
+    </div>
+    <div class="swiper-slide">
+      <article class="card h-100">
+          <div class="card-body text-center">
+            <img class="img-fluid w-25 mb-3" src="assets/icons/faq-icon-3.svg" alt="House icon">
+            <h3>What if I don't have a fixed address?</h3>
+            <p>If you don't have a fixed address, you may still be eligible to receive food assistance. Please contact 613-737-9090 to discuss your situation.</p>
+          </div>
+        </article>
+    </div>
+    <div class="swiper-slide">
+      <article class="card h-100">
+          <div class="card-body text-center">
+            <img class="img-fluid w-25 mb-3" src="assets/icons/faq-icon-4.svg" alt="Hand holding an apple icon ">
+            <h3>How much will I receive?</h3>
+            <p>Food amounts and type are provided based on the numbers of adults and children in the household.</p>
+          </div>
+        </article>
+    </div>
+
+    <div class="swiper-slide">
+      <article class="card h-100">
+          <div class="card-body text-center">
+            <img class="img-fluid w-25 mb-3" src="assets/icons/faq-icon-2-5.svg" alt="Allergy icon represented by a kernel behind a stop sign">
+            <h3>Can I request specific food items?</h3>
+            <p>Requests can be shared with Heron Emergency Food Centre, but specific items cannot always be guaranteed.</p>
+          </div>
+        </article>
+    </div>
+
+
+  </div>
+  <!-- If we need pagination -->
+  <div class="swiper-pagination"></div>
+
+  <!-- If we need navigation buttons -->
+  <div class="swiper-button-prev"></div>
+  <div class="swiper-button-next"></div>
+
+  <!-- If we need scrollbar -->
+  <div class="swiper-scrollbar"></div>
+</div>    
+
+</section>
 
 
  
-   <section>
-      <div class="container">
-        <h2>Live outside of our catchment?</h2>
-        <p>Due to unprecedented demand on food banks, HEFC is only able to provide food to those who live in the catchment area. </p>
+<!-- LIVE OUTSIDE OF OUR CATCHMENT? -->
 
-        <p>If you are not sure which neighbourhood you live in, use this Ottawa Food Bank searchable map to find a food bank close to you.</p>
+<section class="outside-catchment">
+  <div class="container py-5">
+    <div class="row gy-4">
 
+      <div class="col-lg-6">
+        <h2>Live outside of our<br>catchment?</h2>
+        <p>Due to unprecedented demand on food banks, HEFC is only able to provide food to those who live in the catchment area.</p>
 
-
-        <h4>Need food outside of our hours?</h4>
-        <h6>The following food centres are open on days when HEFC is closed:</h6>       
-        <p>It doesn't take much to make a difference. Like to garden? How about sharing the fruits (or should we say vegetables?) of your labour by growing an extra row and bringing it in sometime?</p>    
-        
-        <h4>Become a Board Member</h4>        
-        <p>The HEFC is managed by a board of directors that meets monthly (10 times per year). We are always looking for enthusiastic people to serve on the board. If your skill set includes nutrition, planning, spreadsheet analysis, or technical abilities, we likely will have a role for you!</p>        
-        
-        <h4>Organise a Fundraiser of Food Drive</h4>        
-        <p>Don't have time to volunteer at our Centre? How about organizing a fundraiser or food drive at your school or place of work? </p>
-
-
+        <p>If you are not sure which neighbourhood you live in, use this <a href="https://www.ottawafoodbank.ca/get-help/" target="_blank">Ottawa Food Bank searchable map</a> to find a food bank close to you.</p>
       </div>
-    </section>
+
+      <div class="col-lg-6">
+        <h4>Need food outside of our hours?</h4>
+        <h6>The following food centres are open on days when HEFC is closed:</h6>
+
+        <h6>Salvation Army Food Bank</h6>
+        <p>171 George St <br> Monday, Wednesday, Friday, 9am-4pm <br>Appointment Only 613-241-1573 ext. 268</p>
+
+        <h6>Sadaqa Food Bank (Halal)</h6>
+        <p>174 Colonnade Road South <br> 613-225-0909 <br>Saturday & Sunday 9am-12pm <br>Appointment Only</p> 
+        
+        <h6>Care Centre Ottawa</h6>
+        <p>500 Viewmont Drive <br>613-693-0890<br>Monday (Drop-in), Tuesday - Thursday (Drive-thru)</p>
+        
+        <h6>Fire of God Church</h6>
+        <p>212 Murray St<br>Emergency food program <br>Sunday afternoons</p>        
+
+       
+      </div>
+
+    </div>
+  </div>
+</section>
 
 
 
@@ -203,20 +287,23 @@
  <footer class="site-footer py-5" data-bs-theme="dark">
     <div class="container">
       <div class="row gy-4">
-
-        <div class="col-sm-6 col-lg-3">
-          <h2 class="h4">LOCATION</h2>
-          <address class="mb-0 text-body-secondary">
+            <div class="col-12 col-lg-3 text-center text-lg-start ps-lg-5">
+              <a class="footer-brand" href="index.html">
+                <img class="img-fluid" src="assets/icons/hefc-logo.svg" alt="HEFC logo that looks like a green apple" width="100"></a>
+            </div>
+        <div class="col-lg-3">
+          <h2 class="h4 text-center text-lg-start">LOCATION</h2>
+          <address class="mb-0 text-body-secondary text-center text-lg-start">
             Heron Road Community Centre Building<br>
             1480 Heron Road, 1st Floor,<br>
             Ottawa, ON K1V 6A5<br>
-            <a href="https://maps.app.goo.gl/f47dDYUbtsbAhFsAA" class="link-light">Get directions</a><br>
+            <a href="https://maps.app.goo.gl/f47dDYUbtsbAhFsAA" target="_blank">Get directions</a><br>
           </address>
         </div>
 
-        <div class="col-sm-6 col-lg-3">
-          <h2 class="h4">HOURS</h2>
-          <ul class="list-unstyled text-body-secondary mb-0">
+        <div class="col-lg-3">
+          <h2 class="h4 text-center text-lg-start">HOURS</h2>
+          <ul class="list-unstyled text-body-secondary mb-0 text-center text-lg-start">
             <li>Tuesday  1:30 PM-3:30 PM</li>
             <li>Wednesday  6:00 PM-8:00 PM</li>
             <li>Thursday  1:30 PM-3:30 PM</li>
@@ -224,39 +311,65 @@
           </ul>
         </div>
 
-        <div class="col-sm-6 col-lg-3">
+        <div class="col-lg-3">
           <nav aria-label="Footer">
-            <h2 class="h4">CONTACT US</h2>
-            <ul class="list-unstyled mb-0">
-              <li>Phone: <a href="tel:+1637379090" class="link-light">63-737-9090</a></li>
-              <li>Email: <a href="/privacy.html" class="link-light">info@hefc.ca</a></li>
-            </ul>
-          </nav>
-        </div>
-
-        <div class="col-sm-6 col-lg-3">
-          <h2 class="h4">Follow us</h2>
-          <ul class="list-inline fs-3 mb-0">
-            <li class="list-inline-item me-3">
-              <a href="https://instagram.com/" class="link-light" aria-label="HEFC on Instagram">
+            <h2 class="h4 text-center text-lg-start">CONTACT US</h2>
+            <ul class="list-unstyled mb-0 text-center text-lg-start">
+              <li>Phone: <a href="tel:+1637379090" >63-737-9090</a></li>
+              <li>Email: <a href="#">info@hefc.ca</a></li>
+            <li class="list-inline-item py-3">
+              <a href="https://www.instagram.com/heronemergencyfood/" target="_blank" aria-label="HEFC on Instagram" ><img class="img-fluid" src="assets/icons/instagram-icon.svg" alt="HEFC Instagram logo" width="50">
                 <i class="bi bi-instagram" aria-hidden="true"></i>
               </a>
             </li>
             <li class="list-inline-item">
-              <a href="https://facebook.com/" class="link-light" aria-label="HEFC on Facebook">
+              <a href="https://www.facebook.com/fb-answers/heron-road-food-bank/" target="_blank" aria-label="HEFC on Facebook"><img class="img-fluid" src="assets/icons/facebook-icon.svg" alt="HEFC Facebook logo" width="50">
                 <i class="bi bi-facebook" aria-hidden="true"></i>
               </a>
             </li>
+
+            </ul>
+          </nav>
+        </div>
+
+        <div class="col-lg-3">
+          <ul class="list-inline fs-3 mb-0">
+
           </ul>
         </div>
       </div>
+      
 
-      <hr class="my-4 opacity-25">
-      <p class="mb-0 text-body-secondary small">© 2026 HEFC</p>
+
     </div>
   </footer>
 
+
   <!-- Bootstrap JS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+   <!-- SWIPER JS  -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+<script>
+const swiper = new Swiper('.swiper', {
+  slidesPerView: 1,
+  spaceBetween: 15,
+  navigation: {
+    nextEl: ".swiper-button-next",
+    prevEl: ".swiper-button-prev"
+  },
+  breakpoints: {
+    576: {
+      slidesPerView: 2
+    },
+    992: {
+      slidesPerView: 3
+    }
+  }
+});
+</script>
+
+
 </body>
 </html>
